@@ -15,20 +15,15 @@ Secure Multiparty Computation, so called _tuples_, and part of the
 > ready for production use. It has neither been developed nor tested for a
 > specific use case.
 
-Please have a look at the underlying modules for more information on how to run
-a Castor service and how to interact with it using the provided Java clients:
+The service and the client library are implemented in Go, see [go](go/README.md):
 
-- [Castor Common](castor-common) - A shared library of commonly used
-  functionality.
-- [Castor Service](castor-service) - The microservice implementing the backend
+- [Castor Service](go/cmd/castor) - The microservice implementing the backend
   storage facilities for tuples.
-- [Castor Java Client](castor-java-client) - A Java client library to interact
-  with a Castor service over its REST API. The module provides client
-  implementations to communicate
-  - with the Castor service within a Virtual Cloud Provider.
-  - across Castor services participating in a Virtual Cloud.
-- [Castor Java Upload Client](castor-upload-java-client) - A Java client used to
-  upload pre-generated tuples using Castor's WebSocket interface.
+- [Castor Go Client](go/client) - A Go client library to interact with a Castor
+  service over its REST API (within a Virtual Cloud Provider and across Castor
+  services participating in a Virtual Cloud) and to upload pre-generated tuples
+  over Castor's WebSocket interface.
+- [Helm chart](castor-service/charts/castor) - The chart to deploy the service.
 
 > :bulb: __NOTE__\
 > _Castor_ is only used to manage tuples in a Carbyne Stack

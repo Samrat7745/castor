@@ -1,11 +1,12 @@
 # Castor (Go)
 
 Go implementation of the Carbyne Stack Castor tuple service. It is a drop-in
-replacement for the Java service in this repository: same REST and
-WebSocket/STOMP API, same Postgres schema, MinIO object layout, Redis keys and
-tuple formats. The Java sources stay in the repository as the reference
-implementation; behaviour is verified against them by a recorded-fixture parity
-suite (see *Testing*).
+replacement for the original Java service: same REST and WebSocket/STOMP API,
+same Postgres schema, MinIO object layout, Redis keys and tuple formats. The
+Java sources were removed from this branch; they remain available in the
+upstream repository (https://github.com/carbynestack/castor). Behaviour was
+verified against the Java service by a recorded-fixture parity suite (see
+*Testing*).
 
 ## Build and run
 
@@ -70,9 +71,7 @@ CASTOR_URL=http://host:10100 go test -tags integration ./client   # client again
 ```
 
 Parity against the Java service (recorded fixtures, two Castors, Postgres,
-Redis, MinIO) lives in the `parity/castor` harness of the migration workspace;
-the existing Java client is checked against the Go service with
-`castor-java-client/src/test/.../LiveGoServiceIT.java`.
+Redis, MinIO) lives in the `parity/castor` harness of the migration workspace.
 
 ## Differences from the Java service
 

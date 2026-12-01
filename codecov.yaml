@@ -2,18 +2,6 @@ flag_management:
   default_rules:
     carryforward: true
   individual_flags:
-    - name: parent
+    - name: go
       paths:
-        - castor-parent/
-    - name: common
-      paths:
-        - castor-common/
-    - name: java-client
-      paths:
-        - castor-java-client/
-    - name: upload-java-client
-      paths:
-        - castor-java-client/
-    - name: service
-      paths:
-        - castor-service/
+        - go/

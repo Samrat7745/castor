@@ -3,9 +3,6 @@
 !/.idea/runConfigurations/
 *.iml
 
-### Maven
-target/
-
 ### Go
 cover.*
 
